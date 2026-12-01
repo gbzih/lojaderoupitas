@@ -40,3 +40,8 @@ Sistema web desenvolvido para gerenciamento de loja virtual e controle de invent
 2. Abra o **HeidiSQL** (ou phpMyAdmin), crie um banco de dados chamado `loja_geekies` e importe o script para dentro.
 3. Ajuste as credenciais de conexão com o banco de dados no arquivo de configuração do PHP (caso necessário).
 4. Inicie o Apache/MySQL no seu servidor local e acesse o projeto pelo navegador.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+Link do site: https://lojageekies.infinityfree.io/?i=1
+Link do painel administrativo: https://lojageekies.infinityfree.io/index.php?controller=auth&action=dashboard
